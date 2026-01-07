@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio | Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- ================= BOOTSTRAP ================= -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ================= CUSTOM CSS ================= -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="startTime()">
+
+    <!-- ================= NAVBAR + JAM ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="about.html">Tentang</a>
+                <a class="nav-link active" href="#">Project</a>
+                <a class="nav-link" href="contact.html">Kontak</a>
+            </div>
+
+            <span id="clock" class="clock"></span>
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero small">
+        <div class="container text-center text-white">
+            <h1>Project Saya</h1>
+            <p>Kumpulan project yang pernah saya kerjakan</p>
+        </div>
+    </section>
+
+    <!-- ================= PROJECT CARD ================= -->
+    <div class="container my-5">
+        <div class="row g-4 justify-content-center">
+
+            <!-- PROJECT 1 -->
+            <div class="col-md-4">
+                <div class="card project-card h-100 text-white">
+                    <div class="img-wrapper">
+                        <img src="img/dino.png" class="card-img-top project-img" alt="Dino" data-bs-toggle="modal"
+                            data-bs-target="#imageModal" onclick="showImage(this)">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Website Sejarah Punahnya Dino</h5>
+                        <p class="card-text">
+                            Website edukasi yang membahas sejarah dan
+                            penyebab punahnya dinosaurus.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="col-md-4">
+                <div class="card project-card h-100 text-white">
+                    <div class="img-wrapper">
+                        <img src="img/liga.png" class="card-img-top project-img" alt="Bootstrap" data-bs-toggle="modal"
+                            data-bs-target="#imageModal" onclick="showImage(this)">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Website Bootstrap Liga Inggris</h5>
+                        <p class="card-text">
+                            Website menggunakan framework Bootstrap
+                            dengan tema klasemen Liga Inggris.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 -->
+            <div class="col-md-4">
+                <div class="card project-card h-100 text-white">
+                    <div class="img-wrapper">
+                        <img src="img/supra.png" class="card-img-top project-img" alt="Supra" data-bs-toggle="modal"
+                            data-bs-target="#imageModal" onclick="showImage(this)">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Website Mobil Supra</h5>
+                        <p class="card-text">
+                            Website informatif mengenai sejarah,
+                            spesifikasi, dan desain mobil Toyota Supra.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= MODAL IMAGE ================= -->
+    <div class="modal fade" id="imageModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-dark border-0">
+                <div class="modal-body text-center">
+                    <img id="modalImage" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer text-center">
+        <p>© 2026 Zaki Fairuz Luthfi | 251011700063 | 01SIFP001</p>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

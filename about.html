@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio | Tentang</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="startTime()">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
+
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link active" href="#">Tentang</a>
+                <a class="nav-link" href="projects.html">Project</a>
+                <a class="nav-link" href="contact.html">Kontak</a>
+            </div>
+
+            <span id="clock" class="clock"></span>
+        </div>
+    </nav>
+
+    <section class="hero small">
+        <div class="container text-center text-white">
+            <h1>Tentang Saya</h1>
+        </div>
+    </section>
+    <div class="container my-5">
+
+        <!-- HEADER ABOUT -->
+        <div class="text-center mb-5">
+            <img src="img/pp.jpg" class="profile-img mb-3">
+            <h2 class="fw-bold">Tentang Saya</h2>
+            <p class="text-muted">Profil singkat dan perjalanan saya di bidang web development</p>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="row g-4">
+
+            <!-- TENTANG -->
+            <div class="col-lg-8">
+                <div class="glass-card h-100">
+                    <h4 class="section-title">Profile Saya</h4>
+
+                    <p>
+                        Saya adalah mahasiswa Program Studi Sistem Informasi yang memiliki
+                        ketertarikan tinggi terhadap dunia teknologi informasi, khususnya
+                        pada pengembangan website dan aplikasi berbasis web. Ketertarikan
+                        ini mulai berkembang sejak mempelajari dasar HTML dan CSS, kemudian
+                        berlanjut ke JavaScript dan framework Bootstrap.
+                    </p>
+
+                    <p>
+                        Selama masa perkuliahan, saya terbiasa mengerjakan berbagai tugas
+                        dan project yang berkaitan dengan pembuatan website, mulai dari
+                        perancangan struktur halaman, desain antarmuka pengguna, hingga
+                        implementasi fitur interaktif menggunakan JavaScript.
+                    </p>
+
+                    <p>
+                        Website portofolio ini dibuat sebagai tugas Ujian Akhir Semester
+                        (UAS) mata kuliah Pemrograman Web. Website ini terdiri dari beberapa
+                        halaman yang saling terhubung dan dirancang menggunakan Bootstrap
+                        agar tampil modern, responsif, dan mudah digunakan.
+                    </p>
+                </div>
+            </div>
+
+            <!-- INFO SAMPING -->
+            <div class="col-lg-4">
+                <div class="glass-card h-100">
+                    <h4 class="section-title">Informasi Diri</h4>
+                    <ul class="info-list">
+                        <li><span>Nama</span> Zaki Fairuz Luthfi</li>
+                        <li><span>NIM</span> 251011700063</li>
+                        <li><span>Kelas</span> 01SIFP001</li>
+                        <li><span>Hobi</span> Renang</li>
+                        <li><span>Tools</span> HTML, CSS, JS, Bootstrap</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer text-center">
+        <p>© 2026 Zaki Fairuz Luthfi | 251011700063 | 01SIFP001</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

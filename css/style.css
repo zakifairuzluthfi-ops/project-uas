@@ -1,0 +1,202 @@
+/* ================= GLOBAL ================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
+
+/* ================= NAVBAR ================= */
+.glass-nav {
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+}
+
+/* ================= JAM ================= */
+.clock {
+    font-size: 14px;
+    color: #fff;
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero.small {
+    height: 50vh;
+}
+
+/* ================= CARD ================= */
+.glass-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+}
+/* ================= PROJECT CARD ================= */
+.project-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    border: none;
+    color: #fff;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Hover efek */
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Gambar seragam */
+.project-img {
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Judul */
+.card-title {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* Text */
+.card-text {
+    font-size: 14px;
+    opacity: 0.9;
+}
+img.rounded-circle {
+    border: 3px solid rgba(255,255,255,0.6);
+}
+/* PROFILE IMAGE */
+.profile-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,0.6);
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-left: 4px solid #6ea8fe;
+    padding-left: 10px;
+}
+
+/* INFO LIST */
+.info-list {
+    list-style: none;
+    padding: 0;
+}
+
+.info-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    font-size: 14px;
+}
+
+.info-list li span {
+    font-weight: 600;
+    color: #cfe2ff;
+}
+
+/* GLASS HOVER */
+.glass-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+/* PROJECT CARD */
+.project-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* IMAGE WRAPPER */
+.img-wrapper {
+    height: 220px;
+    overflow: hidden;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.1);
+}
+
+/* CARD BODY */
+.project-card .card-body {
+    padding: 20px;
+}
+
+.project-card .card-title {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.project-card .card-text {
+    font-size: 14px;
+    opacity: 0.9;
+}
+/* FORM STYLE */
+.form-control {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #fff;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: #6ea8fe;
+    box-shadow: 0 0 0 0.2rem rgba(110, 168, 254, 0.25);
+    color: #fff;
+}
+
+/* BUTTON */
+.btn-primary {
+    background: linear-gradient(135deg, #6ea8fe, #4c7ef3);
+    border: none;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
